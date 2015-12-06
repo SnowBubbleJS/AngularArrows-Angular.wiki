@@ -28,7 +28,7 @@
 
 * This is a common practice in Angular to provide functionality amongst its toolkit. It is better known as dependency injection. The injection of `$http` allows for Angular to perform AJAX actions with data so the `myFactory` function will declare a function within it named `getMovieInfo` that returns the `$http.get()` to http://www.omdbapi.com/?t=frozen&y=&plot=short&r=json and returns a Promise with `.then()` for success chained with `.catch()` to manage failures in data retrieval.
 
-* The Promise requires callback functions. Create two functions within `getMovieInfo`, one function called `getMovieComplete` that takes in a **response` parameter and returns `response.data`. The other function is called `getMovieFailed` that will take in an `error` parameter and will `console.log(error)`. The `.then()` will be given `getMovieComplete` as a callback and `.catch()` will take `getMovieFailed`.
+* The Promise requires callback functions. Create two functions within `getMovieInfo`, one function called `getMovieComplete` that takes in a `response` parameter and returns `response.data`. The other function is called `getMovieFailed` that will take in an `error` parameter and will `console.log(error)`. The `.then()` will be given `getMovieComplete` as a callback and `.catch()` will take `getMovieFailed`.
 
 * Having retrieved the persistent data that we are requesting for the **factory** we must output this data from it for other Angular bits to use by returning an object with a key:value pair `getMovieInfo: getMovieInfo` - the property is referencing the function with the same name that is retrieving the data.
 
