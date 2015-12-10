@@ -31,7 +31,9 @@ The pipe symbol (|) takes the output on the left and "pipes" it to the right.  B
 
 - Directives bind behavior to HTML elements.  When the app runs, AngularJS walks through each HTML element looking for directives.  When it finds one, AngularJS triggers that behavior (like attaching a scope or looping through an array).
 
+- Something I'm getting from these lessons are the emphasis of creating a custom directive (might brain-storm on that)
 
+- Directives are a powerful way to create self-contained, interactive components.  Unlike JQuery which adds interactivity as a layer on top of HTML, AngularJS treats interactivity as a native component of HTML.
 
 
 
