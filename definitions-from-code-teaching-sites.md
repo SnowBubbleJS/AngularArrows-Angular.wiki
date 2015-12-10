@@ -35,8 +35,7 @@ The pipe symbol (|) takes the output on the left and "pipes" it to the right.  B
 
 - Directives are a powerful way to create self-contained, interactive components.  Unlike JQuery which adds interactivity as a layer on top of HTML, AngularJS treats interactivity as a native component of HTML.
 
-
-
+- The key rule concept here is the $scope concept, which you’ll tie to all your functions inside a specific controller. The $scope refers to the current element/area in the DOM (no, not the same as this), and encapsulates a very clever scoping capability that keeps data and logic completely scoped inside elements. It brings JavaScript public/private scoping to the DOM, which is fantastic.
 
 
 
