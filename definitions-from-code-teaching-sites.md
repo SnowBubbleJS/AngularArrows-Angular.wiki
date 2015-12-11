@@ -1,4 +1,8 @@
-A directive is a marker on a HTML tag that tells Angular to run or reference some javascript code. Directives allow you to write HTML that expresses the behavior of your application.
+* AngularJS is a JavaScript framework for making dynamic web applications. It lets you use HTML as your template language and lets you extend HTML's syntax to express your application's components clearly and succinctly. Angular's two-way data binding and dependency injection eliminate much of the code you would otherwise have to write.
+
+* An AngularJS Directive extends HTML attributes by placing markers on a HTML tag which tells Angular to run or reference JavaScript code. Directives allow you to write HTML that expresses the behavior of your application.
+
+* AngularJS Expressions binds data to HTML markup by using double curly braces `{{data}}`
 
 Controllers are where we define our app's behavior by defining functions and values.
 
@@ -36,7 +40,6 @@ The pipe symbol (|) takes the output on the left and "pipes" it to the right.  B
 - Directives are a powerful way to create self-contained, interactive components.  Unlike JQuery which adds interactivity as a layer on top of HTML, AngularJS treats interactivity as a native component of HTML.
 
 - The key rule concept here is the $scope concept, which you’ll tie to all your functions inside a specific controller. The $scope refers to the current element/area in the DOM (no, not the same as this), and encapsulates a very clever scoping capability that keeps data and logic completely scoped inside elements. It brings JavaScript public/private scoping to the DOM, which is fantastic.
-
 
 
 
